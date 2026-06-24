@@ -1,0 +1,45 @@
+# Composer dependencies (can be reinstalled via composer install)
+/vendor/
+
+# Environment & sensitive config overrides
+.env
+.env.local
+*.secret
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE & Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# PHP log / error files
+*.log
+error_log
+php_error.log
+
+# Upload files (user-generated content, not source code)
+/uploads/photos/*
+!/uploads/photos/.gitkeep
+/uploads/templates/*
+!/uploads/templates/.gitkeep
+
+# Compiled assets (if any build tools are added later)
+/dist/
+/build/
+
+# Temporary files
+/tmp/
+*.tmp
+*.bak
+*.cache
